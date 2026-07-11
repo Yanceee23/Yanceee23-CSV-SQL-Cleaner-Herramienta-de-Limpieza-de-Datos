@@ -1,0 +1,4 @@
+INSTALAR:
+pandas
+openpyxl
+numpy
