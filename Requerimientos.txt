@@ -1,4 +1,6 @@
-INSTALAR:
 pandas
-openpyxl
 numpy
+openpyxl
+openai
+python-dotenv
+pytest
